@@ -1,0 +1,11 @@
+C:\Users\Ксения\Documents\ПР18\pr18\bin\Debug\pr18.exe.config
+C:\Users\Ксения\Documents\ПР18\pr18\bin\Debug\pr18.exe
+C:\Users\Ксения\Documents\ПР18\pr18\bin\Debug\pr18.pdb
+C:\Users\Ксения\Documents\ПР18\pr18\obj\Debug\pr18.csproj.AssemblyReference.cache
+C:\Users\Ксения\Documents\ПР18\pr18\obj\Debug\pr18.Form1.resources
+C:\Users\Ксения\Documents\ПР18\pr18\obj\Debug\pr18.Form2.resources
+C:\Users\Ксения\Documents\ПР18\pr18\obj\Debug\pr18.Properties.Resources.resources
+C:\Users\Ксения\Documents\ПР18\pr18\obj\Debug\pr18.csproj.GenerateResource.cache
+C:\Users\Ксения\Documents\ПР18\pr18\obj\Debug\pr18.csproj.CoreCompileInputs.cache
+C:\Users\Ксения\Documents\ПР18\pr18\obj\Debug\pr18.exe
+C:\Users\Ксения\Documents\ПР18\pr18\obj\Debug\pr18.pdb
